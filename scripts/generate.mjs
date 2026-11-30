@@ -149,24 +149,22 @@ const UI_STRINGS = {
 
 function loadLocaleBundle(langFileSuffix) {
   const list = loadTsModule(path.join(APP_DATA_DIR, `amulet_data_${langFileSuffix}.ts`));
-  const details = loadTsModule(path.join(APP_DATA_DIR, `amulet_detail_${langFileSuffix}.ts`));
 
   const byId = {};
   for (let id = 1; id <= 36; id++) {
-    const meta = list.find((item) => item.id === id);
-    const detail = details[id];
-    if (!meta || !detail) {
+    const entry = list.find((item) => item.id === id);
+    if (!entry || !entry.tags || !entry.lead || !entry.situations || !entry.energy || !entry.ritualTip || !entry.affirmation) {
       throw new Error(`Missing data for ${langFileSuffix} id=${id}`);
     }
     byId[id] = {
       id,
-      title: meta.amuletTitle,
-      tags: detail.tags,
-      lead: detail.lead,
-      situations: detail.situations,
-      energy: detail.energy,
-      ritualTip: detail.ritualTip,
-      affirmation: detail.affirmation,
+      title: entry.amuletTitle,
+      tags: entry.tags,
+      lead: entry.lead,
+      situations: entry.situations,
+      energy: entry.energy,
+      ritualTip: entry.ritualTip,
+      affirmation: entry.affirmation,
     };
   }
   return byId;

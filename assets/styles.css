@@ -179,28 +179,36 @@ a {
   0% {
     opacity: 0;
     transform: translateY(8px) scale(0.985);
-    box-shadow: 0 0 0 rgba(255, 255, 255, 0), 0 18px 42px rgba(0, 0, 0, 0.65);
-  }
-  45% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    box-shadow: 0 0 26px rgba(242, 238, 232, 0.24), 0 22px 46px rgba(0, 0, 0, 0.72);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
   }
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
-    box-shadow: 0 0 12px rgba(242, 238, 232, 0.08), 0 18px 42px rgba(0, 0, 0, 0.68);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.68);
   }
 }
 
 .amulet-frame {
+  position: relative;
   width: min(264px, 72vw);
   aspect-ratio: 280 / 410;
   border-radius: 8px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.16);
   background: #1a1612;
-  animation: amuletReveal 1.3s ease-out both;
+  animation: amuletReveal 1s ease-out both;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.amulet-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .amulet-img {
@@ -208,6 +216,11 @@ a {
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
 }
 
 .amulet-title {
@@ -626,10 +639,24 @@ a {
 }
 
 .grid-card-img-wrap {
+  position: relative;
   width: 100%;
   aspect-ratio: 280 / 410;
   background: #17130f;
   overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.grid-card-img-wrap::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .grid-card-img {
@@ -637,6 +664,11 @@ a {
   height: 100%;
   object-fit: cover;
   display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
 }
 
 .grid-card-body {

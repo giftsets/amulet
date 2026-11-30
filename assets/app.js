@@ -223,10 +223,24 @@
     }
   }
 
+  function preventAmuletSave(event) {
+    var target = event.target;
+    if (
+      target &&
+      target.closest &&
+      target.closest('.amulet-frame, .grid-card-img-wrap, .amulet-img, .grid-card-img')
+    ) {
+      event.preventDefault();
+    }
+  }
+
   function init() {
     var os = detectOS();
     var currentLang = detectInitialLang();
     applyUI(currentLang, os);
+
+    document.addEventListener('contextmenu', preventAmuletSave);
+    document.addEventListener('dragstart', preventAmuletSave);
 
     document.querySelectorAll('.lang-btn[data-lang]').forEach(function (btn) {
       btn.addEventListener('click', function () {

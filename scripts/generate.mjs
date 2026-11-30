@@ -314,6 +314,7 @@ function renderDetailPage(id, item) {
           class="amulet-img"
           src="../../assets/amulet/amulet_${padded}.png"
           alt="${escapeHtml(item.title)}"
+          draggable="false"
           width="280"
           height="410"
         />
@@ -441,6 +442,7 @@ function renderHubPage(koAmulets) {
               src="./assets/amulet/amulet_${padded}.png"
               alt="${escapeHtml(item.title)}"
               loading="lazy"
+              draggable="false"
               width="280"
               height="410"
             />

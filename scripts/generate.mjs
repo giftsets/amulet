@@ -272,6 +272,7 @@ function renderDetailPage(id, item) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#110E0B" />
+  <meta name="google-site-verification" content="fMZUpldjIPcAedRYUxesnDbzhC1x7SFdv7zifJrAyag" />
   <title>${escapeHtml(pageTitle)}</title>
   <meta name="description" content="${escapeHtml(metaDesc)}" />
   <meta name="keywords" content="${escapeHtml(keywords)}" />
@@ -461,6 +462,7 @@ function renderHubPage(koAmulets) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#110E0B" />
+  <meta name="google-site-verification" content="fMZUpldjIPcAedRYUxesnDbzhC1x7SFdv7zifJrAyag" />
   <title>${escapeHtml(ui.hubDocTitle)}</title>
   <meta name="description" content="${escapeHtml(ui.hubDesc)}" />
   <meta name="keywords" content="${escapeHtml(keywords)}" />

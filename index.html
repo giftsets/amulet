@@ -1,1 +1,699 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="ic_app.png"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="ic_app.png"/><link rel="manifest" href="/amulet/manifest.json"/><title>나를 지켜주는 부적</title><link href="/amulet/static/css/main.f2c188e6.chunk.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script>!function(f){function e(e){for(var t,r,n=e[0],o=e[1],u=e[2],l=0,a=[];l<n.length;l++)r=n[l],Object.prototype.hasOwnProperty.call(p,r)&&p[r]&&a.push(p[r][0]),p[r]=0;for(t in o)Object.prototype.hasOwnProperty.call(o,t)&&(f[t]=o[t]);for(s&&s(e);a.length;)a.shift()();return c.push.apply(c,u||[]),i()}function i(){for(var e,t=0;t<c.length;t++){for(var r=c[t],n=!0,o=1;o<r.length;o++){var u=r[o];0!==p[u]&&(n=!1)}n&&(c.splice(t--,1),e=l(l.s=r[0]))}return e}var r={},p={1:0},c=[];function l(e){if(r[e])return r[e].exports;var t=r[e]={i:e,l:!1,exports:{}};return f[e].call(t.exports,t,t.exports,l),t.l=!0,t.exports}l.m=f,l.c=r,l.d=function(e,t,r){l.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},l.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},l.t=function(t,e){if(1&e&&(t=l(t)),8&e)return t;if(4&e&&"object"==typeof t&&t&&t.__esModule)return t;var r=Object.create(null);if(l.r(r),Object.defineProperty(r,"default",{enumerable:!0,value:t}),2&e&&"string"!=typeof t)for(var n in t)l.d(r,n,function(e){return t[e]}.bind(null,n));return r},l.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return l.d(t,"a",t),t},l.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},l.p="/amulet/";var t=this.webpackJsonpamulet=this.webpackJsonpamulet||[],n=t.push.bind(t);t.push=e,t=t.slice();for(var o=0;o<t.length;o++)e(t[o]);var s=n;i()}([])</script><script src="/amulet/static/js/2.87b9aa2a.chunk.js"></script><script src="/amulet/static/js/main.9f5c1a6a.chunk.js"></script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#110E0B" />
+  <title>나를 지켜주는 부적 - 36종 전통 부적·소원·오늘의 운세</title>
+  <meta name="description" content="재물·연애·시험·건강·삼재까지 지금 나에게 필요한 전통 부적 36종을 스마트폰 위젯과 잠금화면으로 간직해 보세요." />
+  <meta name="keywords" content="나를 지켜주는 부적, 무료 부적, 스마트폰 부적, 재물 부적, 사랑 부적, 합격 부적, 삼재 부적, 건강 부적, 위젯 부적" />
+  <link rel="canonical" href="https://giftsets.github.io/amulet/" />
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var rawId = params.get('id');
+      var rawIdx = params.get('index');
+      var lang = params.get('lang');
+      var targetId = null;
+      if (rawId !== null && rawId !== '') {
+        var parsedId = Number(rawId);
+        if (Number.isFinite(parsedId) && parsedId >= 1 && parsedId <= 36) {
+          targetId = Math.floor(parsedId);
+        }
+      } else if (rawIdx !== null && rawIdx !== '') {
+        var parsedIdx = Number(rawIdx);
+        if (Number.isFinite(parsedIdx) && parsedIdx >= 0) {
+          targetId = parsedIdx >= 36 ? 36 : Math.floor(parsedIdx) + 1;
+        }
+      }
+      if (targetId !== null) {
+        var nextUrl = './p/' + targetId + '/' + (lang ? '?lang=' + encodeURIComponent(lang) : '');
+        window.location.replace(nextUrl);
+      }
+    })();
+  </script>
+
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.json" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="나를 지켜주는 부적" />
+  <meta property="og:title" content="나를 지켜주는 부적 - 36종 전통 부적·소원·오늘의 운세" />
+  <meta property="og:description" content="재물·연애·시험·건강·삼재까지 지금 나에게 필요한 전통 부적 36종을 스마트폰 위젯과 잠금화면으로 간직해 보세요." />
+  <meta property="og:url" content="https://giftsets.github.io/amulet/" />
+  <meta property="og:image" content="https://giftsets.github.io/amulet/assets/og/og_home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="나를 지켜주는 부적 - 36종 전통 부적·소원·오늘의 운세" />
+  <meta name="twitter:description" content="재물·연애·시험·건강·삼재까지 지금 나에게 필요한 전통 부적 36종을 스마트폰 위젯과 잠금화면으로 간직해 보세요." />
+  <meta name="twitter:image" content="https://giftsets.github.io/amulet/assets/og/og_home.jpg" />
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"나를 지켜주는 부적","url":"https://giftsets.github.io/amulet/","description":"재물·연애·시험·건강·삼재까지 지금 나에게 필요한 전통 부적 36종을 스마트폰 위젯과 잠금화면으로 간직해 보세요.","inLanguage":"ko"},{"@type":"SoftwareApplication","name":"나를 지켜주는 부적","operatingSystem":"Android, iOS","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"downloadUrl":"https://play.google.com/store/apps/details?id=com.giftsets.amulet.third"}]}</script>
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="./assets/data.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <div class="page-vignette" aria-hidden="true"></div>
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="./">
+        <img class="brand-icon" src="./ic_app.png" alt="나를 지켜주는 부적" width="28" height="28" />
+        <span class="brand-name" data-i18n="appName">나를 지켜주는 부적</span>
+      </a>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="ko">KO</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh-TW">繁體</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hub-hero">
+      <img class="hub-icon" src="./ic_app.png" alt="나를 지켜주는 부적" width="68" height="68" />
+      <h1 class="hub-title" data-i18n="hubTitle">나를 지켜주는 부적</h1>
+      <p class="hub-desc" data-i18n="hubDesc">재물·연애·시험·건강·삼재까지 지금 나에게 필요한 전통 부적 36종을 스마트폰 위젯과 잠금화면으로 간직해 보세요.</p>
+    </section>
+
+    <section class="cta-card" style="margin-top: 18px;">
+      <div class="store-buttons is-two-col" id="store-buttons" style="margin-top: 0;">
+        <a class="btn-store btn-store-primary" href="https://play.google.com/store/apps/details?id=com.giftsets.amulet.third" target="_blank" rel="noopener noreferrer">Google Play 다운로드</a>
+        <a class="btn-store btn-store-secondary" href="https://apps.apple.com/app/id1474239446" target="_blank" rel="noopener noreferrer">App Store 다운로드</a>
+      </div>
+      <div class="alt-store-row">
+        <a class="alt-store-link is-hidden" id="alt-store-link" href="https://apps.apple.com/app/id1474239446" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+      <h2 class="hub-section-heading" data-i18n="hubGridTitle">무료 부적 36종 전체 보기</h2>
+      <div class="amulet-grid">
+        <a class="grid-card" href="./p/16/" data-amulet-id="16">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_16.png"
+              alt="소원을 이루어 주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">소원을 이루어 주는 부적</div>
+            <div class="grid-card-tags">#소원성취 #재수기본 #길운열림</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/24/" data-amulet-id="24">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_24.png"
+              alt="부자가 되게해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">부자가 되게해주는 부적</div>
+            <div class="grid-card-tags">#재물운 #지출방어 #수입확장</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/5/" data-amulet-id="5">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_05.png"
+              alt="사랑을 이루어 지게 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">사랑을 이루어 지게 하는 부적</div>
+            <div class="grid-card-tags">#연애성취 #인연연결 #매력</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/8/" data-amulet-id="8">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_08.png"
+              alt="사업을 번창하게 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">사업을 번창하게 하는 부적</div>
+            <div class="grid-card-tags">#사업번창 #매출흐름 #위기돌파</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/32/" data-amulet-id="32">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_32.png"
+              alt="취업이 잘되게 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">취업이 잘되게 하는 부적</div>
+            <div class="grid-card-tags">#취업합격 #면접운 #새출발</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/15/" data-amulet-id="15">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_15.png"
+              alt="중요한 시험을 볼 때 지녀야 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">중요한 시험을 볼 때 지녀야 하는 부적</div>
+            <div class="grid-card-tags">#합격운 #집중력 #실전발휘</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/13/" data-amulet-id="13">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_13.png"
+              alt="삼재에 들었을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">삼재에 들었을 때 좋은 부적</div>
+            <div class="grid-card-tags">#삼재방어 #액운차단 #전화위복</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/34/" data-amulet-id="34">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_34.png"
+              alt="큰 걱정이 사라지게 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">큰 걱정이 사라지게 하는 부적</div>
+            <div class="grid-card-tags">#근심해소 #마음평안 #실타래풀림</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/25/" data-amulet-id="25">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_25.png"
+              alt="사람을 구할 때 귀인을 만나는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">사람을 구할 때 귀인을 만나는 부적</div>
+            <div class="grid-card-tags">#좋은인연 #인재만남 #협업운</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/11/" data-amulet-id="11">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_11.png"
+              alt="짝사랑을 이루어지게하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">짝사랑을 이루어지게하는 부적</div>
+            <div class="grid-card-tags">#짝사랑 #용기 #마음전달</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/28/" data-amulet-id="28">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_28.png"
+              alt="승진을 앞두었을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">승진을 앞두었을 때 좋은 부적</div>
+            <div class="grid-card-tags">#승진운 #평가인정 #도약</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/19/" data-amulet-id="19">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_19.png"
+              alt="몸이 아플 때 낫게하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">몸이 아플 때 낫게하는 부적</div>
+            <div class="grid-card-tags">#회복기원 #건강안정 #치유위로</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/3/" data-amulet-id="3">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_03.png"
+              alt="대인관계가 안좋을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">대인관계가 안좋을 때 좋은 부적</div>
+            <div class="grid-card-tags">#인간관계 #오해해소 #온화한기운</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/26/" data-amulet-id="26">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_26.png"
+              alt="연인과 사이가 좋지 않을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">연인과 사이가 좋지 않을 때 좋은 부적</div>
+            <div class="grid-card-tags">#관계회복 #화합 #이별방지</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/27/" data-amulet-id="27">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_27.png"
+              alt="공부를 할 때 머리가 좋아지는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">공부를 할 때 머리가 좋아지는 부적</div>
+            <div class="grid-card-tags">#집중력 #기억력 #컨디션</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/12/" data-amulet-id="12">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_12.png"
+              alt="중요한 결정시 혜안을 주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">중요한 결정시 혜안을 주는 부적</div>
+            <div class="grid-card-tags">#혜안 #현명한선택 #갈림길</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/10/" data-amulet-id="10">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_10.png"
+              alt="물건을 매매 할 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">물건을 매매 할 때 좋은 부적</div>
+            <div class="grid-card-tags">#매매성사 #부동산 #원만한거래</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/21/" data-amulet-id="21">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_21.png"
+              alt="직장을 옮기려 할 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">직장을 옮기려 할 때 좋은 부적</div>
+            <div class="grid-card-tags">#이직성공 #커리어도약 #기회포착</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/14/" data-amulet-id="14">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_14.png"
+              alt="자신을 지켜야 할 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">자신을 지켜야 할 때 좋은 부적</div>
+            <div class="grid-card-tags">#신변보호 #호신 #외부위협차단</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/18/" data-amulet-id="18">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_18.png"
+              alt="이사를 할 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">이사를 할 때 좋은 부적</div>
+            <div class="grid-card-tags">#이사평안 #새터전 #우환방지</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/29/" data-amulet-id="29">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_29.png"
+              alt="바람난 애인이 돌아오는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">바람난 애인이 돌아오는 부적</div>
+            <div class="grid-card-tags">#마음회귀 #연인수호 #유혹차단</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/6/" data-amulet-id="6">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_06.png"
+              alt="불면증에 시달리지 않게 하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">불면증에 시달리지 않게 하는 부적</div>
+            <div class="grid-card-tags">#숙면기원 #잡념비움 #심신안정</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/7/" data-amulet-id="7">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_07.png"
+              alt="악몽을 꾸었을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">악몽을 꾸었을 때 좋은 부적</div>
+            <div class="grid-card-tags">#악몽해소 #밤의수호 #평안</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/30/" data-amulet-id="30">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_30.png"
+              alt="조력자를 찾게해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">조력자를 찾게해주는 부적</div>
+            <div class="grid-card-tags">#조력자 #귀인등장 #난관타개</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/36/" data-amulet-id="36">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_36.png"
+              alt="먼 길을 떠날 때 지켜주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">먼 길을 떠날 때 지켜주는 부적</div>
+            <div class="grid-card-tags">#안전여행 #교통수호 #무사귀환</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/33/" data-amulet-id="33">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_33.png"
+              alt="위험한 일을 할 때 보호해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">위험한 일을 할 때 보호해주는 부적</div>
+            <div class="grid-card-tags">#현장안전 #재해방지 #몸수호</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/17/" data-amulet-id="17">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_17.png"
+              alt="귀신에 홀렸을 때 물리치는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">귀신에 홀렸을 때 물리치는 부적</div>
+            <div class="grid-card-tags">#잡귀물리침 #공간정화 #불안해소</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/2/" data-amulet-id="2">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_02.png"
+              alt="법정 싸움에 휘말렸을 때 이기는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">법정 싸움에 휘말렸을 때 이기는 부적</div>
+            <div class="grid-card-tags">#송사대응 #억울함해소 #유리한흐름</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/1/" data-amulet-id="1">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_01.png"
+              alt="물건을 잃어버렸을 때 찾는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">물건을 잃어버렸을 때 찾는 부적</div>
+            <div class="grid-card-tags">#분실방지 #실마리 #되찾음</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/4/" data-amulet-id="4">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_04.png"
+              alt="도둑이 들지 않게 해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">도둑이 들지 않게 해주는 부적</div>
+            <div class="grid-card-tags">#재물수호 #손실예방 #안전</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/9/" data-amulet-id="9">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_09.png"
+              alt="불의 위험으로부터 지켜주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">불의 위험으로부터 지켜주는 부적</div>
+            <div class="grid-card-tags">#화재예방 #안전수호 #재난방지</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/23/" data-amulet-id="23">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_23.png"
+              alt="협박을 받을 때 보호해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">협박을 받을 때 보호해주는 부적</div>
+            <div class="grid-card-tags">#위협방어 #보복차단 #안전울타리</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/20/" data-amulet-id="20">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_20.png"
+              alt="역마살이 끼었을 때 좋은 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">역마살이 끼었을 때 좋은 부적</div>
+            <div class="grid-card-tags">#마음정착 #방황안정 #습관개선</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/35/" data-amulet-id="35">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_35.png"
+              alt="큰 병을 낫게하는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">큰 병을 낫게하는 부적</div>
+            <div class="grid-card-tags">#쾌유기원 #병고해소 #생명력</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/22/" data-amulet-id="22">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_22.png"
+              alt="아들을 낳게 해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">아들을 낳게 해주는 부적</div>
+            <div class="grid-card-tags">#득남기원 #자손복 #가정경사</div>
+          </div>
+        </a>
+        <a class="grid-card" href="./p/31/" data-amulet-id="31">
+          <div class="grid-card-img-wrap">
+            <img
+              class="grid-card-img"
+              src="./assets/amulet/amulet_31.png"
+              alt="숙취를 빨리 낫게 해주는 부적"
+              loading="lazy"
+              width="280"
+              height="410"
+            />
+          </div>
+          <div class="grid-card-body">
+            <div class="grid-card-title">숙취를 빨리 낫게 해주는 부적</div>
+            <div class="grid-card-tags">#컨디션회복 #속편안함 #맑은정신</div>
+          </div>
+        </a></div>
+    </section>
+
+    <footer class="site-footer" data-i18n="footerCopy">© DomiLabs · 나를 지켜주는 부적</footer>
+  </main>
+
+  
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-brand">
+        <img class="sticky-icon" src="./ic_app.png" alt="" width="34" height="34" />
+        <div class="sticky-copy">
+          <div class="sticky-title" data-i18n="appName">나를 지켜주는 부적</div>
+          <div class="sticky-sub" data-i18n="stickySub">위젯·잠금화면으로 간직하기</div>
+        </div>
+      </div>
+      <div class="sticky-actions" id="sticky-actions">
+        <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.giftsets.amulet.third" target="_blank" rel="noopener noreferrer">Android</a>
+        <a class="sticky-btn-ghost" href="https://apps.apple.com/app/id1474239446" target="_blank" rel="noopener noreferrer">iOS</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

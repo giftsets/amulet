@@ -17,7 +17,7 @@ const SITE_ROOT = '/Users/obang/Workspace_react/amulet_share_page';
 const BASE_URL = 'https://giftsets.github.io/amulet';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.giftsets.amulet.third';
 const APP_STORE_URL = 'https://apps.apple.com/app/id1474239446';
-const TODAY_ISO = '2026-11-30';
+const TODAY_ISO = '2026-12-15';
 
 function loadTsModule(filePath) {
   const source = fs.readFileSync(filePath, 'utf8');
@@ -145,6 +145,36 @@ const UI_STRINGS = {
     hubGridTitle: '全部 36 種免費靈符一覽',
     footerCopy: '© DomiLabs · 守護我的靈符',
   },
+  ja: {
+    appName: '私を守るお守り',
+    shareBadge: '大切な方から贈られたお守り',
+    secSituations: 'このような時にお持ちください',
+    secEnergy: 'このお守りが宿す気運',
+    secRitual: 'おすすめの持ち歩き方',
+    secAffirmation: '心に唱える一言の祈り',
+    ctaTitle: 'このお守りをスマートフォンで大切に持ち歩く',
+    ctaSub: 'ホーム画面ウィジェット・壁紙設定から今日の運勢まで無料でご利用いただけます。',
+    benefit1: '伝統のお守り36種をウィジェット・待受画面にすぐ設定',
+    benefit2: '毎日確認できる今日の運勢・四柱推命・吉日リマインダー',
+    benefit3: 'あなたの願いを直接込めるオーダーメイドお守り作成',
+    downloadGooglePlay: 'Google Playで無料ダウンロード',
+    downloadAppStore: 'App Storeで無料ダウンロード',
+    shortGooglePlay: 'Google Play',
+    shortAppStore: 'App Store',
+    altAndroidLink: 'Android版をダウンロード →',
+    altIosLink: 'iPhone (iOS)版をダウンロード →',
+    copyLink: 'リンクをコピー',
+    copied: 'コピーしました ✓',
+    viewAllAmulets: '全36種のお守りを見る',
+    stickySub: 'ウィジェット・壁紙として持ち歩く',
+    stickyBtn: 'アプリを入手',
+    hubDocTitle: '私を守るお守り - 伝統のお守り36種・願い・今日の運勢',
+    hubTitle: '私を守るお守り',
+    hubDesc:
+      '金運・恋愛・合格・健康・厄除けまで、今のあなたに必要な伝統のお守り36種をスマートフォンのウィジェットや壁紙で毎日お持ちいただけます。',
+    hubGridTitle: '無料のお守り36種一覧',
+    footerCopy: '© DomiLabs · 私を守るお守り',
+  },
 };
 
 function loadLocaleBundle(langFileSuffix) {
@@ -183,6 +213,7 @@ function buildHeaderHtml(rootPrefix) {
         <button type="button" class="lang-btn is-active" data-lang="ko">KO</button>
         <button type="button" class="lang-btn" data-lang="en">EN</button>
         <button type="button" class="lang-btn" data-lang="zh-TW">繁體</button>
+        <button type="button" class="lang-btn" data-lang="ja">日本語</button>
       </div>
     </div>
   </header>`;
@@ -588,6 +619,7 @@ function main() {
   const ko = loadLocaleBundle('ko');
   const en = loadLocaleBundle('en');
   const zhTw = loadLocaleBundle('zh_tw');
+  const ja = loadLocaleBundle('ja');
 
   // 1. assets/data.js
   const siteData = {
@@ -596,6 +628,7 @@ function main() {
       ko,
       en,
       'zh-TW': zhTw,
+      ja,
     },
   };
   fs.mkdirSync(path.join(SITE_ROOT, 'assets'), { recursive: true });

@@ -28,6 +28,7 @@
       return 'zh-TW';
     }
     if (lower === 'en' || lower.indexOf('en-') === 0) return 'en';
+    if (lower === 'ja' || lower.indexOf('ja-') === 0) return 'ja';
     return null;
   }
 

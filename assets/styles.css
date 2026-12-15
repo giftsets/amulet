@@ -706,3 +706,22 @@ a {
 .is-hidden {
   display: none !important;
 }
+
+/* CJK languages without word spaces must allow standard line breaking */
+html[lang='ja'] .hub-desc,
+html[lang='ja'] .lead-text,
+html[lang='ja'] .situation-item,
+html[lang='ja'] .section-body,
+html[lang='ja'] .ritual-box,
+html[lang='ja'] .affirmation-box,
+html[lang='ja'] .grid-card-title,
+html[lang='zh-Hant'] .hub-desc,
+html[lang='zh-Hant'] .lead-text,
+html[lang='zh-Hant'] .situation-item,
+html[lang='zh-Hant'] .section-body,
+html[lang='zh-Hant'] .ritual-box,
+html[lang='zh-Hant'] .affirmation-box,
+html[lang='zh-Hant'] .grid-card-title {
+  word-break: normal;
+  overflow-wrap: break-word;
+}
